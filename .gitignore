@@ -1,0 +1,6 @@
+# The kit is reference only: never part of the entry.
+turkey-run-game-01-kit/
+kit.tar.gz
+# Local build output.
+out/
+out2/
